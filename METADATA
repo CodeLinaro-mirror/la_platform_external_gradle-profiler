@@ -1,0 +1,16 @@
+name: "gradle-profiler"
+description:
+    "A tool to automate the gathering of profiling and benchmarking information "
+    "for Gradle builds."
+
+third_party {
+  identifier {
+    type: "Git"
+    value: "https://github.com/gradle/gradle-profiler"
+    primary_source: true
+    version: "e9a5682ef015995174020f759b7d8e502e4c5004"
+  }
+  version: "e9a5682ef015995174020f759b7d8e502e4c5004"
+  last_upgrade_date { year: 2025 month: 3 day: 19 }
+  license_type: NOTICE
+}
